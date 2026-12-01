@@ -1,0 +1,59 @@
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T12:32:48.300Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T12:32:48.305Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T12:32:48.308Z"}
+{"level":"info","message":"[EMAIL] Mensagem aceita pelo servidor SMTP.","timestamp":"2026-11-26T12:42:44.471Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T12:50:12.939Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-26T12:50:12.955Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T12:50:12.973Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T22:08:54.462Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-26T22:08:54.479Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T22:08:54.492Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T22:34:47.338Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T22:34:47.387Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T22:34:47.589Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T22:34:47.594Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T22:34:47.597Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T22:36:42.614Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T22:36:42.662Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T22:36:42.855Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T22:36:42.865Z"}
+{"level":"warn","message":"POST /tarefas - Dados inválidos.","timestamp":"2026-11-26T22:36:42.869Z"}
+{"level":"info","message":"[EMAIL] Mensagem aceita pelo servidor SMTP.","timestamp":"2026-11-26T22:41:36.523Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T23:24:58.316Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-26T23:24:58.401Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T23:24:58.485Z"}
+{"level":"error","message":"[EMAIL] Erro ao enviar e - mail: Invalid login: 535 5.7.0 Invalid credentials","timestamp":"2026-11-26T23:27:05.862Z"}
+{"level":"error","message":"[EMAIL] Erro ao enviar e - mail: Invalid login: 535 5.7.0 Invalid credentials","timestamp":"2026-11-26T23:30:04.510Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T23:40:37.616Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-26T23:40:37.685Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T23:40:37.746Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T23:43:32.565Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-26T23:43:32.700Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T23:43:32.798Z"}
+{"level":"error","message":"[EMAIL] Erro ao enviar e - mail: Invalid login: 535 5.7.0 Invalid credentials","timestamp":"2026-11-26T23:45:06.265Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-26T23:55:49.633Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-26T23:55:49.702Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-26T23:55:49.772Z"}
+{"level":"info","message":"[EMAIL] Mensagem aceita pelo servidor SMTP.","timestamp":"2026-11-26T23:56:35.533Z"}
+{"level":"info","message":"[EMAIL] Mensagem aceita pelo servidor SMTP.","timestamp":"2026-11-26T23:57:50.980Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-27T00:00:27.454Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-27T00:00:27.557Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-27T00:00:27.625Z"}
+{"level":"info","message":"[EMAIL] Mensagem aceita pelo servidor SMTP.","timestamp":"2026-11-27T00:01:39.817Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-11-27T00:13:14.750Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-11-27T00:13:14.830Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-11-27T00:13:14.890Z"}
+{"level":"info","message":"[EMAIL] Mensagem aceita pelo servidor SMTP.","timestamp":"2026-11-27T00:24:11.859Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-12-01T14:48:16.839Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-12-01T14:48:17.005Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-12-01T14:48:17.315Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-12-01T19:11:12.966Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-12-01T19:11:13.039Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-12-01T19:11:13.848Z"}
+{"level":"info","message":"[EMAIL] Mensagem aceita pelo servidor SMTP.","timestamp":"2026-12-01T20:05:38.768Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-12-01T20:34:41.193Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-12-01T20:34:41.289Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-12-01T20:34:42.227Z"}
+{"level":"info","message":"[BOOT] NODE_ENV=%s, PORT=%s, MONGODB_URI=%s","timestamp":"2026-12-01T20:34:44.558Z"}
+{"level":"info","message":"[BOOT] Servidor ouvindo em http://0.0.0.0:3000","timestamp":"2026-12-01T20:34:44.602Z"}
+{"level":"info","message":"[MONGO] Conectado com sucesso.","timestamp":"2026-12-01T20:34:44.990Z"}

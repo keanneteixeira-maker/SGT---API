@@ -1,0 +1,183 @@
+
+# ============================================================
+# CURSO DE PROGRAMADOR WEB
+# AMBIENTE DE DESENVOLVIMENTO - NODE.JS + MONGODB
+# ============================================================
+#
+# Este arquivo define a infraestrutura Docker utilizada
+# durante o modulo de desenvolvimento backend.
+#
+# COMPONENTES DO AMBIENTE:
+#
+# - Node.js 24 LTS
+# - NPM
+# - MongoDB 7.0
+# - Supervisor
+# - Nodemon (dependencia local do projeto)
+# - Jest (dependencia local do projeto)
+#
+# COMANDOS PARA GERENCIAMENTO DO AMBIENTE:
+#
+# run.bat
+#     Prepara e inicializa o ambiente completo.
+#
+# run.bat iniciar
+#     Inicializa sem reinstalar as dependencias.
+#
+# run.bat atualizar
+#     Instala dependencias conforme o package.json.
+#
+# run.bat logs
+#     Exibe as mensagens e os erros da aplicacao.
+#
+# run.bat status
+#     Exibe a situacao atual do container.
+#
+# test.bat
+#     Executa os testes automatizados.
+#
+# stop.bat
+#     Interrompe a execucao do container.
+#
+# stop.bat remover
+#     Remove o container e a rede do projeto.
+#
+# ============================================================
+
+services:
+
+  curso-node:
+
+    # Imagem Docker personalizada, publicada no Docker Hub.
+    # A utilizacao de uma tag explicita garante que todos
+    # os alunos utilizem a mesma versao do ambiente.
+    image: papadopoli/curso-node:1.2.0
+
+    # Nome atribuido ao container.
+    # Facilita sua identificacao e a execucao de comandos.
+    container_name: curso-node
+
+    # ========================================================
+    # CONFIGURACAO DAS PORTAS
+    # ========================================================
+    #
+    # Formato:
+    # PORTA_DO_COMPUTADOR:PORTA_DO_CONTAINER
+    #
+    # Porta 3000:
+    # Disponibiliza a aplicacao Node.js.
+    #
+    # Porta 27017:
+    # Disponibiliza o MongoDB para ferramentas externas,
+    # como MongoDB Compass.
+    #
+    # O endereco 127.0.0.1 restringe o acesso ao MongoDB
+    # ao proprio computador, evitando sua exposicao na rede.
+
+    ports:
+      - "3000:3000"
+      - "127.0.0.1:27017:27017"
+
+    # ========================================================
+    # VARIAVEIS DE AMBIENTE
+    # ========================================================
+    #
+    # Carrega as configuracoes armazenadas no arquivo .env.
+    #
+    # Exemplos:
+    # - Porta da aplicacao.
+    # - Endereco de conexao com o MongoDB.
+    # - Ambiente de execucao.
+    # - Chaves utilizadas na autenticacao.
+    #
+    # O arquivo .env nao deve ser publicado no GitHub
+    # caso contenha senhas, tokens ou outras credenciais.
+
+    env_file:
+      - .env
+
+    environment:
+
+      # Habilita o monitoramento de arquivos por polling
+      # para ferramentas baseadas no Chokidar.
+      CHOKIDAR_USEPOLLING: "true"
+
+      # Habilita o polling para ferramentas baseadas
+      # no Watchpack, caso sejam utilizadas no projeto.
+      WATCHPACK_POLLING: "true"
+
+    # ========================================================
+    # VOLUMES E PERSISTENCIA DE DADOS
+    # ========================================================
+    #
+    # Os volumes permitem compartilhar arquivos entre
+    # o computador do aluno e o container, alem de preservar
+    # dados mesmo quando o container for removido.
+
+    volumes:
+
+      # Compartilha o codigo-fonte da aplicacao.
+      #
+      # As alteracoes realizadas no VS Code ficam
+      # imediatamente disponiveis dentro do container.
+      #
+      # O Nodemon monitora essas alteracoes e reinicia
+      # automaticamente a aplicacao Node.js.
+
+      - ./app:/app
+
+      # Armazena os dados do MongoDB no computador do aluno.
+      #
+      # Os dados permanecem armazenados mesmo quando
+      # o container e interrompido, removido ou recriado.
+
+      - ./mongo-data:/data/db
+
+      # Volume nomeado utilizado para armazenar as
+      # dependencias do Node.js.
+      #
+      # Evita conflitos entre pacotes instalados no Windows
+      # e pacotes instalados no ambiente Linux do container.
+      #
+      # Permite reutilizar as dependencias mesmo quando
+      # o container for removido e posteriormente recriado.
+
+      - node_modules:/app/node_modules
+
+    # ========================================================
+    # SEGURANCA E PERMISSOES
+    # ========================================================
+    #
+    # Executa os processos utilizando um usuario Linux
+    # nao privilegiado.
+    #
+    # UID: identificador do usuario.
+    # GID: identificador do grupo.
+    #
+    # Os valores devem corresponder aos definidos
+    # durante a construcao da imagem Docker.
+
+    user: "10001:10001"
+
+    # Define o tempo concedido aos processos para realizar
+    # um encerramento gracioso antes de serem interrompidos
+    # forcadamente pelo Docker.
+    #
+    # Esse intervalo permite que o Supervisor encerre
+    # adequadamente a aplicacao Node.js e o MongoDB.
+
+    stop_grace_period: 40s
+
+# ============================================================
+# DECLARACAO DOS VOLUMES NOMEADOS
+# ============================================================
+#
+# Os volumes nomeados sao gerenciados pelo Docker.
+#
+# Diferentemente dos volumes anonimos, podem ser reutilizados
+# automaticamente quando o container for recriado.
+#
+# O volume abaixo armazena as dependencias NPM da aplicacao.
+
+volumes:
+  node_modules:
