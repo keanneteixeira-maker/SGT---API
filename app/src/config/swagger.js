@@ -15,6 +15,10 @@ const swaggerOptions = {
         url: "http://localhost:3000",
         description: "Servidor local"
       },
+      {
+      url: "https://sgt-api-tbz9.onrender.com/",
+      description: "Ambiente de produção"
+      },
     ],
 
     components: {
